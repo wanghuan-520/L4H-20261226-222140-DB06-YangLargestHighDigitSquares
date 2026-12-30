@@ -1,0 +1,7 @@
+{"n":5,"k":2,"possibleM":8,"leading":64,"trailing":144,"checked":32,"found":[],"seconds":0.011053833000000011}
+{"n":5,"k":2,"possibleM":8,"leading":64,"trailing":544,"checked":1,"found":[],"seconds":0.004844915999999998}
+{"n":6,"k":3,"possibleM":8,"leading":94,"trailing":144,"checked":48,"found":[],"seconds":0.004185041999999996}
+{"n":6,"k":3,"possibleM":8,"leading":94,"trailing":544,"checked":5,"found":[],"seconds":0.004624041000000006}
+{"n":23,"k":11,"possibleM":8,"leading":3329,"trailing":11504,"checked":119679,"found":[],"seconds":0.05844524999999999}
+{"n":23,"k":11,"possibleM":8,"leading":3329,"trailing":49408,"checked":8329,"found":[],"seconds":0.08776325}
+{"n":41,"k":20,"possibleM":8,"leading":220163,"trailing":3660824,"checked":39859109,"found":[],"seconds":31.762555917}
