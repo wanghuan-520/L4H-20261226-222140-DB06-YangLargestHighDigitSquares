@@ -1,0 +1,17 @@
+name = "yang_all_zero_gap_windows"
+version = "0.1.0"
+defaultTargets = ["GapZeroTwo"]
+
+[leanOptions]
+warningAsError = true
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "56a005855ea17e0b0958f73ec801ae140b0a1679"
+
+[[lean_lib]]
+name = "Target"
+
+[[lean_lib]]
+name = "GapZeroTwo"
